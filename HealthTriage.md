@@ -1,7 +1,7 @@
 # **HealthTriage - Features and Overview**
 
 ## **Introduction**
-**HealthTriage** is an intelligent **symptom-based medical recommendation system** that provides users with **accurate diagnosis suggestions, personalized treatment options, and nearby healthcare facility recommendations**. This platform leverages **AI, user-friendly interfaces, and geolocation-based services** to deliver a seamless healthcare experience.
+**HealthTriage** is an intelligent **symptom-based medical recommendation system** that provides users with **accurate diagnosis suggestions, personalized treatment options, and nearby healthcare facility recommendations**. This platform leverages **AI, user-friendly interfaces, and optional geolocation-based services** to deliver a seamless healthcare experience.
 
 ---
 
@@ -10,12 +10,12 @@
 ### **1. Authentication**
 🔹 Secure **User Registration and Login** with multi-factor authentication (MFA) options.
 
-🔹 Integration with **Google, Apple, and Facebook login** for seamless access.
+🔹 Integration with **Google, and Facebook login** if possible for seamless access.
 
 🔹 **Role-based access** (e.g., users, doctors, and administrators) for enhanced security.
 
 ### **2. Symptom Checker & Diagnosis**
-🔹 **Intuitive Symptom Input:** Users can enter symptoms via **text search, predefined selection, or voice input**.
+🔹 **Intuitive Symptom Input:** Users can enter symptoms via **text search or predefined selection**.
 
 🔹 **AI-Driven Diagnosis:** Machine learning algorithms analyze symptoms and provide **probable conditions**.
 
@@ -26,14 +26,10 @@
 ### **3. Nearby Clinic & Pharmacy Finder (Optional)**
 🔹 **Geolocation-Based Recommendations:** Users receive a list of **nearby clinics, hospitals, and pharmacies**.
 
-🔹 **Location Input Support:** Users can enter **zip codes or cities** to search for medical facilities.
-
-🔹 **Real-Time Availability Check:** Integration with healthcare APIs to show **doctor availability, opening hours, and estimated wait times**.
+🔹 **N/B:** Geolocation based Maps is not compulsory, Users can enter **zip codes or cities** to search for medical facilities.
 
 ### **4. User Profile & Health History**
-🔹 **Symptom History Tracking:** Users can **log previous symptoms and treatment history**.
-
-🔹 **Personalized Treatment Preferences:** The system adapts to **user preferences for medical or herbal remedies**.
+🔹 **Symptom History Tracking:** Users can **log previous symptoms and result history**.
 
 🔹 **Optional Medical Profile:** Users can input **chronic conditions, allergies, and medication history** for better recommendations.
 
@@ -55,16 +51,10 @@
 
 🔹 **AI Model Trainer** – Custom AI training tool to refine **diagnostic accuracy**.
 
-### **2. Geolocation & API Integration**
+### **2. Geolocation & API Integration (Optional)**
 🔹 **Google Maps API / OpenStreetMap** for **real-time clinic & pharmacy location tracking**.
-
-🔹 **FHIR (Fast Healthcare Interoperability Resources) API** for **medical facility and doctor availability integration**.
 
 🔹 **Secure Health Data Storage** with **HIPAA-compliant cloud services**.
 
 ---
 
-## **Future Enhancements**
-✅ **Telemedicine Integration** – Enable users to **consult doctors online**.
-✅ **Wearable Device Support** – Sync health data from **smartwatches and fitness trackers**.
-✅ **Prescription Management** – Automated **prescription tracking and refill reminders**.
