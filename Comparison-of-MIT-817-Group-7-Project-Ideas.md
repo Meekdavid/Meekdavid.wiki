@@ -1,7 +1,7 @@
 # **Comparative Analysis: Asset Management System, HealthTriage, and NaijaVoice**
 
 ## **Introduction**
-This document provides a comparative analysis of three innovative systems: **Asset Management System**, **HealthTriage**, and **NaijaVoice**. The comparison is based on various parameters such as **ease of implementation, innovation, impact, scalability, technical complexity, and suitability for an academic Master's project**. Each system serves a unique purpose, targeting different user bases and industries.
+This document provides a comparative analysis of three innovative systems: **Asset Management System**, **HealthTriage**, and **NaijaVoice**. The comparison is based on various parameters such as **ease of implementation, innovation, impact, scalability, technical complexity, and suitability for an academic Master's project**.
 
 ---
 
