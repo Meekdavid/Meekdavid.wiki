@@ -9,7 +9,9 @@
 
 ### **1. Authentication**
 🔹 Secure **User Registration and Login** with multi-factor authentication (MFA) options.
+
 🔹 Integration with **Google, Apple, and Facebook login** for seamless access.
+
 🔹 **Role-based access** (e.g., users, doctors, and administrators) for enhanced security.
 
 ### **2. Symptom Checker & Diagnosis**
